@@ -1,0 +1,11 @@
+RDF/XML parses and application loader accepts graph : PASS
+Skill/Question/Misconception disjoint asserted memberships : PASS
+All 3 object properties have domain and range : PASS
+All object property assertions satisfy explicit domain and range : PASS
+Question exact-cardinality axioms and asserted values : PASS
+All 24 equations satisfy their exact rational solution : PASS
+Four skills and six questions per skill : PASS
+Prerequisites valid and acyclic (Knowledge loader) : PASS
+Every question has exactly one matching question subclass : PASS
+All integer data assertions use integer datatype : PASS
+10/10 passed; 405 triples. Not HermiT classification or proof of OWL consistency.

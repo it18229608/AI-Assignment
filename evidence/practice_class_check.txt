@@ -1,0 +1,6 @@
+PASS: equivalentClass = Question AND (hasSkill VALUE two)
+PASS: six members derived by evaluating the stored expression: two_1, two_2, two_3, two_4, two_5, two_6
+PASS: no extra practice-class individual or manually asserted members
+PASS: candidate interpretation satisfies checked subclass, disjointness, cardinality, domain/range, functional and irreflexive axioms
+Graph: 417 triples; named domain classes: 8; named individuals: 33
+Scope: targeted expression evaluation and candidate-model checks only; HermiT/OWL-DL classification remains unexecuted.

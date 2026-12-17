@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:as="https://example.org/algebrasense#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/algebrasense#add_4">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#AdditiveQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#add"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-7</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-2</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#neg_5">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#NegativeCoefficientQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#neg"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-6</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#add_1">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#AdditiveQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#add"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#add_6">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#AdditiveQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#add"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-3</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-10</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#neg_4">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#NegativeCoefficientQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#neg"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-5</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-2</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-17</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#two_4">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#TwoStepQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#two"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-7</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#two_3">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#TwoStepQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#two"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-9</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#two_1">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#TwoStepQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#two"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#neg_2">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#NegativeCoefficientQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#neg"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-3</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-5</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#neg_3">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#NegativeCoefficientQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#neg"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-4</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-12</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#neg">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Skill"/>
+    <rdfs:label>Negative coefficients</rdfs:label>
+    <as:hint>Reverse the constant, then divide by the signed coefficient.</as:hint>
+    <as:sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:sequence>
+    <as:requires rdf:resource="https://example.org/algebrasense#two"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#two_6">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#TwoStepQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#two"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-2</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-23</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#neg_6">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#NegativeCoefficientQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#neg"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-7</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-31</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#Misconception">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#mul_6">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#MultiplicativeQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#mul"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">48</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N88c935982d8e4282a0d43334b6683dfe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne4ce11c153734205b6fd82aed6f943ca"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#add">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Skill"/>
+    <rdfs:label>Addition and subtraction</rdfs:label>
+    <as:hint>Reverse the constant using the same operation on both sides.</as:hint>
+    <as:sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:sequence>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#add_5">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#AdditiveQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#add"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#two_5">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#TwoStepQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#two"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#ruleKind">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#mul_2">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#MultiplicativeQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#mul"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-20</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#error_inverse">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:label>Wrong inverse operation</rdfs:label>
+    <as:feedback>Add/subtract the constant with its opposite sign; the same operation is applied to both sides.</as:feedback>
+    <as:ruleKind>inverse</as:ruleKind>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05ddedd40bbd452bb26024486af7ce7e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/algebrasense#a"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbe10c3f52199410ca4ce873bb2650639">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/algebrasense#order"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#mul_3">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#MultiplicativeQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#mul"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#mul_1">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#MultiplicativeQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#mul"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#add_2">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#AdditiveQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#add"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-4</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#neg_1">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#NegativeCoefficientQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#neg"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-2</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#TwoStepQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/algebrasense#Question"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#two_2">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#TwoStepQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#two"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-4</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#add_3">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#AdditiveQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#add"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#mul_4">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#MultiplicativeQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#mul"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#hasSkill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdfs:range rdf:resource="https://example.org/algebrasense#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6dc170e9a7942669b458a121658a2d5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/algebrasense#c"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#mul">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Skill"/>
+    <rdfs:label>Multiplication and division</rdfs:label>
+    <as:hint>Divide both sides by the non-zero coefficient.</as:hint>
+    <as:sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</as:sequence>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#TwoStepPracticeQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/algebrasense#Question"/>
+    <owl:equivalentClass rdf:nodeID="N88c935982d8e4282a0d43334b6683dfe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na6577815d3504598a29d92d1668d783a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/algebrasense#hasSkill"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#feedback">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#hint">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Skill"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#error_sign">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:label>Sign error</rdfs:label>
+    <as:feedback>Check the sign when dividing by the coefficient and when subtracting a negative.</as:feedback>
+    <as:ruleKind>sign</as:ruleKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#sequence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Skill"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne4ce11c153734205b6fd82aed6f943ca">
+    <rdf:first rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:rest rdf:nodeID="N31dba8fe1c0348d78739048aa84d6bea"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a820b5bd26b4e5ab6ed4a1550766492">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/algebrasense#hasSkill"/>
+    <owl:hasValue rdf:resource="https://example.org/algebrasense#two"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#AdditiveQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/algebrasense#Question"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#mul_5">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdf:type rdf:resource="https://example.org/algebrasense#MultiplicativeQuestion"/>
+    <as:hasSkill rdf:resource="https://example.org/algebrasense#mul"/>
+    <as:a rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</as:a>
+    <as:b rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</as:b>
+    <as:c rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">-12</as:c>
+    <as:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</as:order>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_inverse"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_divide"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_sign"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_ignore"/>
+    <as:possibleError rdf:resource="https://example.org/algebrasense#error_generic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#Question">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:subClassOf rdf:nodeID="Na6577815d3504598a29d92d1668d783a"/>
+    <rdfs:subClassOf rdf:nodeID="N05ddedd40bbd452bb26024486af7ce7e"/>
+    <rdfs:subClassOf rdf:nodeID="N8667bb90321946318fe23e2fe0a72389"/>
+    <rdfs:subClassOf rdf:nodeID="Nc6dc170e9a7942669b458a121658a2d5"/>
+    <rdfs:subClassOf rdf:nodeID="Nbe10c3f52199410ca4ce873bb2650639"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#requires">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Skill"/>
+    <rdfs:range rdf:resource="https://example.org/algebrasense#Skill"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#possibleError">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdfs:range rdf:resource="https://example.org/algebrasense#Misconception"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#error_divide">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:label>Forgot to divide</rdfs:label>
+    <as:feedback>After isolating the term containing x, divide both sides by the coefficient.</as:feedback>
+    <as:ruleKind>divide</as:ruleKind>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8667bb90321946318fe23e2fe0a72389">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://example.org/algebrasense#b"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#order">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/algebrasense#Question"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#error_ignore">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:label>Ignored constant</rdfs:label>
+    <as:feedback>Remove the constant before dividing by the coefficient.</as:feedback>
+    <as:ruleKind>ignore</as:ruleKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#error_generic">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Misconception"/>
+    <rdfs:label>Unclassified error</rdfs:label>
+    <as:feedback>Substitute your answer into the original equation, then isolate x step by step.</as:feedback>
+    <as:ruleKind>generic</as:ruleKind>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#two">
+    <rdf:type rdf:resource="https://example.org/algebrasense#Skill"/>
+    <rdfs:label>Two-step equations</rdfs:label>
+    <as:hint>Subtract the constant before dividing by the coefficient.</as:hint>
+    <as:sequence rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</as:sequence>
+    <as:requires rdf:resource="https://example.org/algebrasense#add"/>
+    <as:requires rdf:resource="https://example.org/algebrasense#mul"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#Skill">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="https://example.org/algebrasense#Question"/>
+    <owl:disjointWith rdf:resource="https://example.org/algebrasense#Misconception"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#MultiplicativeQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/algebrasense#Question"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31dba8fe1c0348d78739048aa84d6bea">
+    <rdf:first rdf:nodeID="N9a820b5bd26b4e5ab6ed4a1550766492"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense#NegativeCoefficientQuestion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://example.org/algebrasense#Question"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/algebrasense">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

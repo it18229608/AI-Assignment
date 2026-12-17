@@ -1,0 +1,1 @@
+Live browser navigation not completed: Chromium returned net::ERR_BLOCKED_BY_ADMINISTRATOR on local loopback URL. Run browser_evidence.py in an environment permitting local navigation. Offline DOM checks and HTTP API tests were completed separately.

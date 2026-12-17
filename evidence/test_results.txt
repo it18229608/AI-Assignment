@@ -1,0 +1,33 @@
+test_all_solutions (test_tutor.EngineTests.test_all_solutions) ... ok
+test_bank_count (test_tutor.EngineTests.test_bank_count) ... ok
+test_correct (test_tutor.EngineTests.test_correct) ... ok
+test_cycle_rejected (test_tutor.EngineTests.test_cycle_rejected) ... ok
+test_duplicate_submit_rejected (test_tutor.EngineTests.test_duplicate_submit_rejected) ... ok
+test_exact_fractions (test_tutor.EngineTests.test_exact_fractions) ... ok
+test_generic_feedback (test_tutor.EngineTests.test_generic_feedback) ... ok
+test_hinted_not_independent (test_tutor.EngineTests.test_hinted_not_independent) ... ok
+test_invalid_input (test_tutor.EngineTests.test_invalid_input) ... ok
+test_live_ontology_change (test_tutor.EngineTests.test_live_ontology_change) ... ok
+test_prerequisites (test_tutor.EngineTests.test_prerequisites) ... ok
+test_progression (test_tutor.EngineTests.test_progression) ... ok
+test_remediation (test_tutor.EngineTests.test_remediation) ... ok
+test_retry_not_independent (test_tutor.EngineTests.test_retry_not_independent) ... ok
+test_skip_rejected (test_tutor.EngineTests.test_skip_rejected) ... ok
+test_start (test_tutor.EngineTests.test_start) ... ok
+test_wrong_answer (test_tutor.EngineTests.test_wrong_answer) ... ok
+test_zero_coeff_rejected (test_tutor.EngineTests.test_zero_coeff_rejected) ... ok
+test_answer_integration (test_tutor.HTTPTests.test_answer_integration) ... ok
+test_headers (test_tutor.HTTPTests.test_headers) ... ok
+test_host (test_tutor.HTTPTests.test_host) ... ok
+test_html (test_tutor.HTTPTests.test_html) ... ok
+test_invalid_json_shape (test_tutor.HTTPTests.test_invalid_json_shape) ... ok
+test_no_traversal (test_tutor.HTTPTests.test_no_traversal) ... ok
+test_origin (test_tutor.HTTPTests.test_origin) ... ok
+test_payload_limit (test_tutor.HTTPTests.test_payload_limit) ... ok
+test_reset (test_tutor.HTTPTests.test_reset) ... ok
+test_session_isolation (test_tutor.HTTPTests.test_session_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.748s
+
+OK

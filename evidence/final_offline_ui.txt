@@ -1,0 +1,7 @@
+Initial DOM render: PASS
+Incorrect answer feedback: PASS
+Supported practice: PASS
+Complete adaptive pathway: PASS
+Restart: PASS
+390px viewport: PASS
+No uncaught JS errors: PASS
